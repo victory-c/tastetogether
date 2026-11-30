@@ -123,6 +123,7 @@ The local database is created at `data/local.db` on first use. Optional: run `ba
 npm test             # unit tests: ranking, occasion filters, domain, security, Qloo adapter (synthetic fixtures)
 npm run typecheck
 npm run qloo:smoke   # optional live smoke test against the real API
+python3 -m unittest discover -s tests   # setup-qloo.sh .env.local rewriting (no real credentials)
 ```
 
 See [docs/TESTING.md](docs/TESTING.md) for manual two-browser and failure checks.
